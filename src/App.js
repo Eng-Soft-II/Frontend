@@ -5,6 +5,7 @@ import Adocao from './pages/Adocao';
 import Ajudar from './pages/Ajudar';
 import AdminLogin from './pages/AdminLogin';
 import DetalhesAnimal from './pages/DetalhesAnimal';
+import FormPage from "./pages/FormPage";
 import 'bootstrap/dist/css/bootstrap.min.css';
 
 
@@ -18,6 +19,7 @@ function App() {
         <Route path="/ajudar" element={<Ajudar />} />
         <Route path="/entrar" element={<AdminLogin />} />
         <Route path="/animal/:id" element={<DetalhesAnimal />} />
+        <Route path="/formulario" element={<FormPage />} />
       </Routes>
       <Footer />
     </Router>

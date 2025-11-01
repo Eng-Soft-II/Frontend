@@ -1,4 +1,5 @@
 import React from "react";
+import "./FormCheckbox.css";
 
 export default function FormCheckbox({ label, name, checked, onChange }) {
   return (

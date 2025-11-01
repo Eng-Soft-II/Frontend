@@ -1,0 +1,71 @@
+/* Fundo geral */
+.form-bg {
+  background-color: #ffeef5;
+  min-height: 100vh;
+  padding-top: 40px;
+}
+
+/* Card */
+.form-card {
+  background: #ffffff;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 4px;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* Título */
+.form-card h2 {
+  font-weight: 700;
+  color: #222;
+}
+
+.form-card .subtitle {
+  color: #777;
+  font-size: 16px;
+  margin-top: -10px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Títulos de seção */
+.section-title {
+  margin-top: 30px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
+.section-divider {
+  height: 2px;
+  width: 100%;
+  background-color: #ffd1e3;
+  margin-bottom: 20px;
+  border-radius: 2px;
+}
+
+/* Inputs padrão */
+.form-control,
+.form-select,
+textarea.form-control {
+  border-radius: 12px !important;
+  border: 1px solid #ffd2e5;
+  background-color: #fff5fa;
+  padding: 12px;
+  color: #444;
+}
+
+.form-control:focus,
+.form-select:focus,
+textarea:focus {
+  border-color: #d88da7 !important;
+  box-shadow: 0 0 0 0.25rem rgba(255, 143, 195, 0.25);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .form-card {
+    padding: 25px;
+  }
+}

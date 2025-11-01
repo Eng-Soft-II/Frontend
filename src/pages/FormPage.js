@@ -1,12 +1,13 @@
 import React, { useState } from "react";
 import { useLocation } from "react-router-dom";
 import Navbar from "../components/Navbar";
-import FormInput from "./FormInput";
-import FormSelect from "./FormSelect";
-import FormRadio from "./FormRadio";
-import FormTextarea from "./FormTextarea";
-import FormCheckbox from "./FormCheckbox";
-import FormButton from "./FormButton";
+import FormInput from "../components/FormInput";
+import FormSelect from "../components/FormSelect";
+import FormRadio from "../components/FormRadio";
+import FormTextArea from "../components/FormTextArea";
+import FormCheckbox from "../components/FormCheckbox";
+import FormButton from "../components/FormButton";
+import "./FormPage.css";
 import 'bootstrap/dist/css/bootstrap.min.css';
 
 export default function FormPage() {
@@ -42,14 +43,13 @@ export default function FormPage() {
   return (
     <>
       <Navbar />
-      <div className="container py-5">
+      <div className="container p-5 form-card mt-4 ">
         <h2 className="mb-4 text-center">Formulário de Adoção</h2>
 
         {/* Mostrar o pet selecionado */}
         {pet ? (
           <div className="mb-4 text-center">
             <h5>Você está adotando: {pet.nome}</h5>
-            <img src={pet.imagem} alt={pet.nome} style={{ maxWidth: '200px' }} />
           </div>
         ) : (
           <p className="text-muted text-center">Nenhum animal selecionado.</p>
@@ -99,14 +99,14 @@ export default function FormPage() {
             onChange={handleChange}
             options={["Sim", "Não"]}
           />
-          <FormTextarea
+          <FormTextArea
             label="Descreva sua experiência com animais de estimação"
             name="experiencia"
             value={formData.experiencia}
             onChange={handleChange}
             placeholder="Já teve pets antes? Quais? Por quanto tempo? O que aconteceu com eles?"
           />
-          <FormTextarea
+          <FormTextArea
             label="Por que você quer adotar um animal?"
             name="motivacao"
             value={formData.motivacao}
@@ -122,6 +122,7 @@ export default function FormPage() {
           <FormButton text="Enviar Solicitação" />
         </form>
       </div>
+
     </>
   );
 }

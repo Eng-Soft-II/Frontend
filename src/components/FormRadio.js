@@ -1,6 +1,7 @@
 import React from "react";
+import "./FormRadio.css";
 
-export default function FormRadio({ label, name, value, onChange, options }) {
+export default function FormRadio({ label, name, value, onChange, options = [] }) {
   return (
     <div className="mb-3">
       <label className="form-label d-block">{label}</label>
@@ -13,8 +14,11 @@ export default function FormRadio({ label, name, value, onChange, options }) {
             value={opt}
             checked={value === opt}
             onChange={onChange}
+            id={`${name}-${i}`}
           />
-          <label className="form-check-label">{opt}</label>
+          <label className="form-check-label" htmlFor={`${name}-${i}`}>
+            {opt}
+          </label>
         </div>
       ))}
     </div>

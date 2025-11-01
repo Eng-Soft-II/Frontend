@@ -1,0 +1,16 @@
+/* Botão rosa */
+.btn.btn-pink {
+  background-color: #d88da7;
+  border: none;
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  color: white;
+  font-size: 17px;
+  font-weight: 600;
+  transition: 0.2s ease-in-out;
+}
+
+.btn.btn-pink:hover {
+  background-color: #d88da7;
+}

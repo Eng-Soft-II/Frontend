@@ -7,6 +7,7 @@ import AdminLogin from './pages/AdminLogin';
 import DetalhesAnimal from './pages/DetalhesAnimal';
 import FormPage from "./pages/FormPage";
 import Cadastro from './pages/Cadastro';
+import Dashboard from "./pages/Dashboard";
 import 'bootstrap/dist/css/bootstrap.min.css';
 
 
@@ -21,6 +22,8 @@ function App() {
         <Route path="/entrar" element={<AdminLogin />} />
         <Route path="/animal/:id" element={<DetalhesAnimal />} />
         <Route path="/formulario" element={<FormPage />} />
+        <Route path="/" element={<AdminLogin />} />
+        <Route path="/dashboard" element={<Dashboard />} />
         <Route path="/cadastro" element={<Cadastro />} />
       </Routes>
       <Footer />

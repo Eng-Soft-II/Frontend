@@ -1,46 +1,51 @@
-import React from "react";
+import React, { useState } from "react";
 import Navbar from "../components/Navbar";
-import "./AdminLogin.css";
 import { useNavigate } from "react-router-dom";
+import "./AdminLogin.css";
 
 export default function AdminLogin() {
-  const navigate = useNavigate(); // ✅ Agora está dentro do componente!
+  const navigate = useNavigate();
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
+
+  const handleLogin = () => {
+    // Simulação de login
+    if (email === "adotante@example.com") {
+      navigate("/dashboard", { state: { userType: "adotante" } });
+    } else if (email === "voluntario@example.com") {
+      navigate("/dashboard", { state: { userType: "voluntario" } });
+    } else {
+      alert("Usuário ou senha inválidos!");
+    }
+  };
 
   return (
     <>
       <Navbar />
-
       <div className="login-bg">
-
         <div className="login-content">
-
-          {/* Ícone coração */}
           <div className="heart-icon">♡</div>
-
-          {/* Título */}
           <h1 className="login-title">Protetoras em Ação</h1>
           <h2 className="login-subtitle">Bem-vinda de volta!</h2>
 
-          {/* Card */}
           <div className="login-card">
-
-            <input 
-              type="text" 
-              className="login-input" 
-              placeholder="Email ou nome de usuário" 
+            <input
+              type="text"
+              placeholder="Email ou nome de usuário"
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
+              className="login-input"
             />
-
-            <input 
-              type="password" 
-              className="login-input" 
-              placeholder="Senha" 
+            <input
+              type="password"
+              placeholder="Senha"
+              value={password}
+              onChange={(e) => setPassword(e.target.value)}
+              className="login-input"
             />
+            <div className="forgot-password">Esqueceu sua senha?</div>
 
-            <div className="forgot-password">
-              Esqueceu sua senha?
-            </div>
-
-            <button className="login-button">
+            <button className="login-button" onClick={handleLogin}>
               Entrar
             </button>
 
@@ -53,7 +58,6 @@ export default function AdminLogin() {
                 Cadastre-se
               </span>
             </p>
-
           </div>
         </div>
       </div>

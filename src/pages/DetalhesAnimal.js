@@ -18,7 +18,10 @@ export default function DetalhesAnimal() {
   return (
     <>
       <Navbar />
-      <div className="container mt-4">
+      
+      <div style={{ backgroundColor: "#ffe6ef", minHeight: "100vh" }}>
+      <div className="container">
+
         {pet ? (
           <DetalheAnimal pet={pet} onAdotar={handleAdotar} />
         ) : (
@@ -30,6 +33,7 @@ export default function DetalhesAnimal() {
       </div>
       <div className='bg-light'>
         <CardsAnimalHome/>
+      </div>
       </div>
     </>
   );

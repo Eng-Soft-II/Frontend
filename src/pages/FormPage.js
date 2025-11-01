@@ -43,7 +43,7 @@ export default function FormPage() {
   return (
     <>
       <Navbar />
-      <div className="container p-5 form-card mt-4 ">
+      <div className="container p-5 form-card mt-4 " style={{backgroundColor: "#ffeef5"}}>
         <h2 className="mb-4 text-center">Formulário de Adoção</h2>
 
         {/* Mostrar o pet selecionado */}

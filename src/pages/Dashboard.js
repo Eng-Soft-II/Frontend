@@ -29,7 +29,7 @@ export default function Dashboard() {
   return (
     <>
       <Navbar />
-      <div className="container dashboard-container mt-5">
+      <div className="container dashboard-container mt-5"  style={{backgroundColor: "#ffeef5"}}>
 
         {/* Adotante */}
         {userType === "adotante" && (

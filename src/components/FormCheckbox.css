@@ -1,0 +1,5 @@
+/* Checkbox */
+.form-check-input[type="checkbox"]:checked {
+  background-color: #d88da7;
+  border-color: #d88da7;
+}
